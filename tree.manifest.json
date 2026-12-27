@@ -1,0 +1,16 @@
+{
+  "format": "ORANGEA1",
+  "encoding": "gzip-parts",
+  "rawBytes": 58246000,
+  "gzBytes": 21310072,
+  "parts": [
+    {
+      "file": "tree.bin.gz.p1",
+      "bytes": 10655036
+    },
+    {
+      "file": "tree.bin.gz.p2",
+      "bytes": 10655036
+    }
+  ]
+}

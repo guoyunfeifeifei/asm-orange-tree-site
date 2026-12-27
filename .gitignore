@@ -1,0 +1,9 @@
+source/node_modules/
+source/build/
+source/dist/
+source/public/tree.bin
+source/public/tree.bin.gz*
+source/public/tree.manifest.json
+source/screenshots/
+source/.vite/
+

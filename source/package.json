@@ -1,0 +1,26 @@
+{
+  "name": "asm-orange-tree",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "橙序 ORANGEA — an orange tree grown procedurally in pure x86-64 assembly, shown alone in a WebGL2 stage.",
+  "scripts": {
+    "gen": "powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1",
+    "pack": "node scripts/pack-tree.mjs",
+    "predev": "node scripts/pack-tree.mjs",
+    "dev": "vite --host 127.0.0.1 --port 5188 --strictPort",
+    "prebuild": "node scripts/pack-tree.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4188 --strictPort",
+    "shots": "node scripts/shots.mjs",
+    "test": "node scripts/interaction-test.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

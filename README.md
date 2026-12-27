@@ -1,7 +1,7 @@
 # 橙序 ORANGEA · 一棵长在汇编里的橙树
 
 **🌐 GitHub Pages：<https://guoyunfeifeifei.github.io/asm-orange-tree-pages/>**
-**⚡ jsDelivr 镜像（同一仓库、同一份构建）：<https://cdn.jsdelivr.net/gh/guoyunfeifeifei/asm-orange-tree-pages@main/index.html>**
+**⚡ jsDelivr 备用镜像（同一构建，镜像仓库）：<https://cdn.jsdelivr.net/gh/guoyunfeifeifei/asm-orange-tree-site@main/index.html>**
 
 > **只画这棵树。** 没有界面、没有文字浮层、没有草丛野花、没有远景果园，也没有任何第二主体。
 > 一棵由手写 x86-64 汇编逐顶点生成的瓦伦西亚甜橙，单独站在一束午后暖光里。
